@@ -163,8 +163,8 @@ export default function Home() {
                   parseInt(date) === currentDate
                     ? 'today'
                     : parseInt(date) === currentDate + 1
-                    ? 'tomorrow'
-                    : day;
+                      ? 'tomorrow'
+                      : day;
                 return (
                   <div key={k}>
                     <EventDate>
@@ -219,6 +219,16 @@ export default function Home() {
             <div>
               <Title>PAST EVENTS</Title>
               <Spacing size={16} />
+              <PastEventsItem
+                onClick={() => router.push('/past-events?filter=apr-jun-2026')}
+              >
+                APR - JUN 2026
+              </PastEventsItem>
+              <PastEventsItem
+                onClick={() => router.push('/past-events?filter=jan-mar-2026')}
+              >
+                JAN - MAR 2026
+              </PastEventsItem>
               <PastEventsItem
                 onClick={() => router.push('/past-events?filter=oct-dec-2025')}
               >

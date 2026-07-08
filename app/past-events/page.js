@@ -50,6 +50,22 @@ const createMonthKey = (time) => {
 };
 
 const getFilterDate = (filter) => {
+  if (filter === 'apr-jun-2026') {
+    const stateDate = new Date(2026, 3, 1, 0, 0, 0, 0);
+    const endDate = new Date(2026, 5, 31, 23, 59, 59, 999);
+    return {
+      startDate: stateDate.toISOString(),
+      endDate: endDate.toISOString(),
+    };
+  }
+  if (filter === 'jan-mar-2026') {
+    const stateDate = new Date(2026, 0, 1, 0, 0, 0, 0);
+    const endDate = new Date(2026, 2, 31, 23, 59, 59, 999);
+    return {
+      startDate: stateDate.toISOString(),
+      endDate: endDate.toISOString(),
+    };
+  }
   if (filter === 'oct-dec-2025') {
     const stateDate = new Date(2025, 9, 1, 0, 0, 0, 0);
     const endDate = new Date(2025, 11, 31, 23, 59, 59, 999);
@@ -208,7 +224,7 @@ function PastEventsContent() {
             groupedEventsByMonth &&
             monthKeys.map((time) => {
               const groupedEvents = groupEventsByDate(
-                groupedEventsByMonth[time]
+                groupedEventsByMonth[time],
               );
               const keys = groupedEvents ? Object.keys(groupedEvents) : [];
               return (
