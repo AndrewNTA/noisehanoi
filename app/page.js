@@ -85,7 +85,7 @@ const PastEventsItem = styled('div')({
 
 const ARTICLES_QUERY = gql`
   query Articles {
-    articles(first: 10, orderBy: publishedAt_DESC) {
+    articles(first: 5, orderBy: publishedAt_DESC) {
       brief
       id
       name
