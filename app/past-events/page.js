@@ -52,7 +52,7 @@ const createMonthKey = (time) => {
 const getFilterDate = (filter) => {
   if (filter === 'apr-jun-2026') {
     const stateDate = new Date(2026, 3, 1, 0, 0, 0, 0);
-    const endDate = new Date(2026, 5, 31, 23, 59, 59, 999);
+    const endDate = new Date(2026, 5, 30, 23, 59, 59, 999);
     return {
       startDate: stateDate.toISOString(),
       endDate: endDate.toISOString(),
@@ -76,7 +76,7 @@ const getFilterDate = (filter) => {
   }
   if (filter === 'jul-sep-2025') {
     const stateDate = new Date(2025, 6, 1, 0, 0, 0, 0);
-    const endDate = new Date(2025, 8, 31, 23, 59, 59, 999);
+    const endDate = new Date(2025, 8, 30, 23, 59, 59, 999);
     return {
       startDate: stateDate.toISOString(),
       endDate: endDate.toISOString(),
@@ -84,7 +84,7 @@ const getFilterDate = (filter) => {
   }
   if (filter === 'apr-jun-2025') {
     const stateDate = new Date(2025, 3, 1, 0, 0, 0, 0);
-    const endDate = new Date(2025, 5, 31, 23, 59, 59, 999);
+    const endDate = new Date(2025, 5, 30, 23, 59, 59, 999);
     return {
       startDate: stateDate.toISOString(),
       endDate: endDate.toISOString(),
