@@ -220,6 +220,16 @@ export default function Home() {
               <Title>PAST EVENTS</Title>
               <Spacing size={16} />
               <PastEventsItem
+                onClick={() => router.push('/past-events?filter=oct-dec-2026')}
+              >
+                OCT - DEC 2026
+              </PastEventsItem>
+              <PastEventsItem
+                onClick={() => router.push('/past-events?filter=jul-sep-2026')}
+              >
+                JUL - SEP 2026
+              </PastEventsItem>
+              <PastEventsItem
                 onClick={() => router.push('/past-events?filter=apr-jun-2026')}
               >
                 APR - JUN 2026
